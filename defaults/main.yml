@@ -1,6 +1,6 @@
 ---
 # defaults file for helmfile
-helmfile_ver: 1.8.7
+helmfile_ver: 1.9.0
 helmfile_mirror: https://github.com/helmfile/helmfile/releases/download
 helmfile_arch_map:
   386: 386
@@ -1359,3 +1359,21 @@ helmfile_checksums:
     windows_amd64: sha256:d828af1d5ab46a34a2d7712837584d1032e53022fdda8acd99a86b43761a2f0a
     # https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_windows_arm64.tar.gz
     windows_arm64: sha256:41c77cf20bf32e077cfcd89de23d928be77965a196154238c60985d77c1a70e6
+  # https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_checksums.txt
+  '1.9.0':
+    # https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:fed2015b33ad877f6486f5fd1d060767605cffaa9026c13bbcdabc9f223d70d0
+    # https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:eee45bd3013589dbb2fcff023644e95e9337c16cab5677ab506838a5444cec69
+    # https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_386.tar.gz
+    linux_386: sha256:9a0e93619bb57334ec6ead70a10c9c27ca2bb946a516f40145816f56f351b49b
+    # https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_arm64.tar.gz
+    linux_arm64: sha256:4cc00f45bfab617804d442c157e9c1cf302ec762508316d2108e501717390aec
+    # https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_amd64.tar.gz
+    linux_amd64: sha256:8508bb7791ec5e934810f41f5d4919677819723499153245d182294c103ba563
+    # https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_386.tar.gz
+    windows_386: sha256:fef5860bd5b8ac10399488e8d93cc971f0eac1ad8c483ca8474e732dac1211b5
+    # https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_amd64.tar.gz
+    windows_amd64: sha256:433ea893f7f15a7a773b42d4c59e213fecc72ce8e422621b6a995a7a960f354d
+    # https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_arm64.tar.gz
+    windows_arm64: sha256:f0b845e9f82ce1e2e5b13d9e065b02f9ab9c70085d41f33e3ac4f7b7618b6ff9
